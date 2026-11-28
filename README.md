@@ -29,3 +29,8 @@ Price & Tariff Anomaly Detector/
 │   ├── tariff_regression.py
 │   └── visualize_results.py
 └── README.md
+
+## Visual Diagnostics
+![Price Anomalies by HS Code](01_price_anomalies_by_hs.png)
+![Actual vs Predicted Landed Price](02_actual_vs_predicted.png)
+![Duty Leakage by Origin](03_duty_leakage_by_origin.png)
